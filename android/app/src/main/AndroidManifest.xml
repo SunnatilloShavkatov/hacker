@@ -33,15 +33,15 @@
     <!-- Overlay (Draw over other apps) -->
     <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
 
-    <!-- APK o‘rnatish -->
-    <uses-permission
-        android:name="android.permission.REQUEST_INSTALL_PACKAGES"
-        tools:ignore="RequestInstallPackagesPolicy" />
+<!--    &lt;!&ndash; APK o‘rnatish &ndash;&gt;-->
+<!--    <uses-permission-->
+<!--        android:name="android.permission.REQUEST_INSTALL_PACKAGES"-->
+<!--        tools:ignore="RequestInstallPackagesPolicy" />-->
 
-    <!-- Barcha ilovalarni ko‘rish -->
-    <uses-permission
-        android:name="android.permission.QUERY_ALL_PACKAGES"
-        tools:ignore="PackageVisibilityPolicy,QueryAllPackagesPermission" />
+<!--    &lt;!&ndash; Barcha ilovalarni ko‘rish &ndash;&gt;-->
+<!--    <uses-permission-->
+<!--        android:name="android.permission.QUERY_ALL_PACKAGES"-->
+<!--        tools:ignore="PackageVisibilityPolicy,QueryAllPackagesPermission" />-->
 
     <!-- Telefon ma’lumotlari -->
     <uses-permission android:name="android.permission.READ_PHONE_NUMBERS" />
@@ -63,7 +63,7 @@
         android:name="${applicationName}"
         android:exported="true"
         android:icon="@mipmap/ic_launcher"
-        android:label="Hacker"
+        android:label="Hacktivist"
         android:requestLegacyExternalStorage="true"
         android:supportsRtl="true">
         <activity
