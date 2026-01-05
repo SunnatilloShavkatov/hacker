@@ -1,4 +1,4 @@
-package uz.beelab.hacker
+package uz.beelab.hacktivist
 
 import io.flutter.embedding.android.FlutterActivity
 
