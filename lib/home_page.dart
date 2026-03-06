@@ -1,6 +1,7 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
+import 'package:hacker/card_scanner_page.dart';
 import 'package:hacker/rive_page.dart';
 import 'package:hacker/speaking_page.dart';
 import 'package:permission_handler/permission_handler.dart';
@@ -28,6 +29,14 @@ class HomePage extends StatelessWidget {
           },
           icon: const Icon(Icons.record_voice_over_outlined),
           label: const Text('OPEN SPEAKING PAGE'),
+        ),
+        const SizedBox(height: 16),
+        FilledButton.icon(
+          onPressed: () async {
+            await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const CardScannerPage()));
+          },
+          icon: const Icon(Icons.credit_card_outlined),
+          label: const Text('OPEN CARD SCANNER'),
         ),
         const SizedBox(height: 16),
         ElevatedButton(

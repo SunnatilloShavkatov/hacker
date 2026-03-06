@@ -31,7 +31,7 @@ android {
 
     defaultConfig {
         applicationId = "uz.beelab.hacker"
-        minSdk = flutter.minSdkVersion
+        minSdk = 24
         targetSdk = flutter.targetSdkVersion
         multiDexEnabled = true
         versionCode = flutter.versionCode
@@ -80,4 +80,3 @@ flutter {
 dependencies {
     implementation("androidx.multidex:multidex:2.0.1")
 }
-

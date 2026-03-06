@@ -67,7 +67,9 @@
             <string>UIInterfaceOrientationLandscapeRight</string>
         </array>
         <key>NSContactsUsageDescription</key>
-        <string>Kontaktlarni ko‘rsatish uchun ruxsat kerak</string>
+        <string>Kontaktlarni ko'rsatish uchun ruxsat kerak</string>
+        <key>NSCameraUsageDescription</key>
+        <string>Kartani skan qilish uchun kamera ruxsati kerak</string>
         <key>NSMicrophoneUsageDescription</key>
         <string>Gapni tinglash va mikrofon bilan ishlash uchun ruxsat kerak</string>
         <key>NSSpeechRecognitionUsageDescription</key>
