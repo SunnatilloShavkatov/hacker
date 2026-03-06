@@ -68,6 +68,10 @@
         </array>
         <key>NSContactsUsageDescription</key>
         <string>Kontaktlarni ko‘rsatish uchun ruxsat kerak</string>
+        <key>NSMicrophoneUsageDescription</key>
+        <string>Gapni tinglash va mikrofon bilan ishlash uchun ruxsat kerak</string>
+        <key>NSSpeechRecognitionUsageDescription</key>
+        <string>Aytilgan gapni matnga aylantirish uchun ruxsat kerak</string>
         <key>NSUserNotificationUsageDescription</key>
         <string>Bildirishnomalarni yuborish uchun ruxsat kerak</string>
     </dict>

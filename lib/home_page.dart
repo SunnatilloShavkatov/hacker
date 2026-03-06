@@ -1,6 +1,8 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
+import 'package:hacker/rive_page.dart';
+import 'package:hacker/speaking_page.dart';
 import 'package:permission_handler/permission_handler.dart';
 
 class HomePage extends StatelessWidget {
@@ -12,6 +14,22 @@ class HomePage extends StatelessWidget {
     body: ListView(
       padding: const EdgeInsets.all(16),
       children: <Widget>[
+        FilledButton.icon(
+          onPressed: () async {
+            await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const RivePage()));
+          },
+          icon: const Icon(Icons.animation_outlined),
+          label: const Text('OPEN RIVE PAGE'),
+        ),
+        const SizedBox(height: 16),
+        FilledButton.icon(
+          onPressed: () async {
+            await Navigator.of(context).push(MaterialPageRoute<void>(builder: (_) => const SpeakingPage()));
+          },
+          icon: const Icon(Icons.record_voice_over_outlined),
+          label: const Text('OPEN SPEAKING PAGE'),
+        ),
+        const SizedBox(height: 16),
         ElevatedButton(
           onPressed: () async {
             await requestSmsPermissions();

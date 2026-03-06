@@ -10,8 +10,8 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => MaterialApp(
-    title: 'Flutter Demo',
-    theme: ThemeData(colorScheme: .fromSeed(seedColor: Colors.deepPurple)),
+    title: 'Hacker',
+    theme: ThemeData(colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF0F766E))),
     home: const HomePage(),
   );
 }
