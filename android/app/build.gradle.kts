@@ -31,7 +31,7 @@ android {
 
     defaultConfig {
         applicationId = "uz.beelab.hacker"
-        minSdk = 24
+        minSdk = flutter.minSdkVersion
         targetSdk = flutter.targetSdkVersion
         multiDexEnabled = true
         versionCode = flutter.versionCode
